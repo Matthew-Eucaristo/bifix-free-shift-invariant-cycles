@@ -1,3 +1,5 @@
+> **Moved.** This artifact is now maintained in [`Matthew-Eucaristo/math-problems`](https://github.com/Matthew-Eucaristo/math-problems/tree/main/problems/bifix-free-shift-invariant-cycles). This repository is retained as a read-only historical snapshot; corrections, verification updates, issues, and pull requests should use the consolidated repository.
+
 # Cycle Structure of Bifix-Free Shift-Invariant Maps (`arXiv:2611.41513`)
 
 This repository proves the **Bifix-Free Cycle Structure Conjecture** of *Shift-invariant functions with the polynomial composition property* ([arXiv:2611.41513](https://arxiv.org/abs/2611.41513), November 2026).
